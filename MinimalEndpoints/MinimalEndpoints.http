@@ -1,6 +1,17 @@
 @MinimalEndpoints_HostAddress = http://localhost:5064
 
-GET {{MinimalEndpoints_HostAddress}}/weatherforecast/
-Accept: application/json
+GET {{MinimalEndpoints_HostAddress}}/api/v1/get
+
+###
+
+POST {{MinimalEndpoints_HostAddress}}/api/v1/post
+
+###
+
+PUT {{MinimalEndpoints_HostAddress}}/api/v1/put
+
+###
+
+DELETE {{MinimalEndpoints_HostAddress}}/api/v1/delete
 
 ###
